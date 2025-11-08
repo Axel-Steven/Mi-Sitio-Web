@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    align-items: center;
+}
+
+body {
+    background: linear-gradient(
+        to bottom,
+        #E7F5DC,  
+        #CFE1B9,  
+        #B6C99B,
+        #98A77C,
+        #88976C
+    );
+}
+
+nav {
+    display: inline-block;
+    color: black;
+    background-color: rgb(255, 244, 230);
+    text-align: center;
+    padding: 0em 1em;
+    margin-top: 1.5em;
+    width: 48%;
+    min-width: 10rem;
+    border-radius: 40px;
+    box-shadow: 2px 3px 15px 1px;
+}
+ 
+nav li {
+    display: inline-block;
+    margin: 1.5em 1em 1.5em 1em;
+}
+
+nav a {
+    display: inline-block;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 1.5rem;
+    color: black;
+    text-decoration: none;
+    padding: 0.4em;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.678);
+    transform: scale(1.1);
+    border-radius: 20px;
+}
+
+h2 {
+    font-family: "Josefin Sans", sans-serif; 
+}
+
+p {
+    font-family: "Kode Mono", monospace;
+    font-size: 1.3rem;
+}
+
+.head h1 {
+    display: inline-block;
+    font-family: "Josefin Sans", sans-serif;
+    color: black;
+    background-color: #ff1677;
+    padding: 0.8em;
+    margin-top: 1.5em;
+    width: 10%;
+    min-width: 10rem;
+    border-radius: 4em;
+    box-shadow: 3px 3px 13px 2px;
+}
+
+div.target {
+    background-color: rgb(0, 255, 200);
+    display: flex;
+    justify-content: center;
+    margin: 3em auto;
+    width: 70%;
+    padding: 2.5em;
+    border-radius: 7vh;
+    box-shadow: 3px 3px 18px 2px;
+}
+
+.target h2 {
+    margin: 0em 0em 1em 0em;
+    font-size: 2rem;
+}
+
+.contexto {
+    margin: 0em 0em 0em 1em;
+}
+
+div.target1 {
+    background-color: rgb(62, 194, 255);
+    display: flex;
+    justify-content: center;
+    margin: 3em auto;
+    width: 70%;
+    padding: 2.5em;
+    border-radius: 7vh;
+    box-shadow: 3px 3px 18px 2px;
+}
+
+.target1 h2 {
+    margin: 0em 0em 1em 0em;
+    font-size: 2rem;
+}
+
+.contexto1 {
+    margin: 0em 2.5em 0em 0em;
+}
+
+div.target2 {
+    background-color:antiquewhite;
+    display: flex;
+    justify-content: center;
+    margin: 3em auto;
+    width: 70%;
+    padding: 2.5em;
+    border-radius: 7vh;
+    box-shadow: 3px 3px 18px 2px;
+}
+
+.target2 h2 {
+    margin: 0em 0em 1em 0em;
+    font-size: 2rem;
+}
+
+.contexto2 {
+    margin: 0em 0em 0em 2em;
+}
+
+div.target3 {
+    background-color: rgb(199, 59, 255);
+    display: flex;
+    justify-content: center;
+    margin: 3em auto;
+    width: 70%;
+    padding: 2.5em;
+    border-radius: 7vh;
+    box-shadow: 3px 3px 18px 2px;
+}
+
+.target3 h2 {
+    margin: 0em 0em 1em 0em;
+    font-size: 2rem;
+}
+
+.contexto3 {
+    margin: 0em 2.5em 0em 0em;
+}
+
+.target img {
+    width: 600px;
+    height: 400px;
+    box-shadow: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 15px 2px black;
+}
+
+.target1 img {
+    width: 600px;
+    height: 400px;
+    box-shadow: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 15px 2px black;
+}
+
+.target2 img {
+    width: 600px;
+    height: 400px;
+    box-shadow: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 15px 2px black;
+}
+
+.target3 img {
+    width: 600px;
+    height: 400px;
+    box-shadow: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 15px 2px black;
+}
+
+footer {
+    background-color: rgb(255, 230, 198);
+    display: flex;
+    justify-content: center;
+    padding:1.3em 0em 0.1em 0em;
+    width: 60%;
+    margin: 1em auto;
+
+    border-radius: 35px;
+    box-shadow: 3px 3px 18px 2px;
+}
+
+footer div.columna {
+    margin: 0em 4em 0em 4em;
+}
+
+footer div h2 {
+    font-family: "Archivo Black", sans-serif;
+    margin-bottom: 0.8em;
+}
+
+footer ul {
+    font-family: "Josefin Sans", sans-serif;
+    color: black;
+    list-style-type: none;
+    font-size: 1.3em;
+}
+footer a {
+    display: inline-block;
+    font-family: "Josefin Sans", sans-serif;
+    color: black;
+    text-decoration: none;
+}
+
+footer ul li {
+    margin: 0.3em 0em 1.3em 0em;
+}
+
+img {
+    display: inline-block;
+    width: 20px;
+    margin-right: 0.3em;
+}
+
+.github {
+    width: 170px;
+}
+
+.github:hover {
+    transform: scale(1.2);
+}
+
+.links {
+    color: white;
+    padding: 0.5em 0.8em 0.5em 0.8em;
+    background-color: rgb(0, 0, 0);
+    border-radius: 18px;
+    box-shadow: 1px 1px 8px 1px black;
+}
+
+.links:hover {
+    background-color: rgb(71, 71, 71);
+    box-shadow: 1px 1px 13px 1px rgb(0, 0, 0);
+    transform: scale(1.2);
+}
+
+.red1 {
+    padding: 0.6em;
+    background-color: aliceblue;
+    border-radius: 30px;
+    box-shadow: 1px 1px 7px 1px black;
+}
+
+.red2 {
+    padding: 0.6em;
+    background-color: aliceblue;
+    border-radius: 30px;
+    box-shadow: 1px 1px 7px 1px black;
+}
+
+.red3 {
+    padding: 0.6em;
+    background-color: aliceblue;
+    border-radius: 30px;
+    box-shadow: 1px 1px 7px 1px black;
+}
+
+.red1:hover {
+    color: white;
+    background-color: rgb(255, 0, 144);
+    box-shadow: 1px 1px 7px 1px black;
+    transform: scale(1.2);
+}
+
+.red2:hover {
+    color: white;
+    background-color: blue;
+    box-shadow: 1px 1px 7px 1px black;
+    transform: scale(1.2);
+}
+
+.red3:hover {
+    color: white;
+    background-color: rgb(88, 88, 88);
+    box-shadow: 1px 1px 7px 1px black;
+    transform: scale(1.2);
+}
+
+

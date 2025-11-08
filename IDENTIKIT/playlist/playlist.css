@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    align-items: center;
+}
+
+body {
+    background-color: black;
+}
+
+h1, h2, h3 {
+    font-family: "Archivo Black", sans-serif;
+}
+
+a {
+    font-family: "Kode Mono", monospace;
+}
+
+p {
+    font-family: "Kode Mono", monospace;
+}
+
+nav {
+    display: inline-block;
+    color: red;
+    background-color: rgb(118, 6, 27);
+    text-align: center;
+    padding: 0em 1em;
+    margin: 2em 28em;
+    width: 48%;
+    min-width: 10rem;
+    border-radius: 40px;
+    box-shadow: 2px 3px 15px 1px;
+}
+
+ 
+nav li {
+    display: inline-block;
+    margin: 1.5em 1em 1.5em 1em;
+}
+
+nav a {
+    text-shadow: 2px 2px 15px black;
+    display: inline-block;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none;
+    padding: 0.4em;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.271);
+    transform: scale(1.1);
+    border-radius: 20px;
+}
+
+.container {
+    background-color: black;
+    text-align: center;
+    height: 100%;
+}
+ 
+aside {
+    display: inline-block;
+    background-color: rgb(143, 8, 32);
+    padding: 3em 1.2em 0em 1.2em;
+    width: 25%;
+    height: 94vh;
+    border-radius: 15px;
+    margin: 0px 10px 30px 10px;
+    box-shadow: 2px 2px 20px 2px red;
+}
+
+aside h1 {
+    font-family: "Archivo Black", sans-serif;
+    color: white;
+    text-shadow: 2px 2px 15px black;
+    width: 100%;
+    margin-top: 0.5em;
+}
+ 
+aside li {
+    list-style-type: none;
+    margin: 3em 1em;
+}
+
+.home {
+    padding: none;
+}
+
+.home a {
+    font-size: 1.8rem;
+    color: white;
+    background-color: rgb(180, 0, 0);
+    text-decoration: none;
+    padding: 0.7em 1.5em 0.7em 0.7em;
+    border-radius: 40px;
+    box-shadow: 1px 1px 25px 1px black;
+}
+
+.home {
+    margin: 4em 0em;
+}
+
+.peli {
+    display: block;
+    text-shadow: 2px 2px 15px black;
+    font-size: 1.8rem;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(180, 0, 0);
+    padding: 1em 4em;
+    border-radius: 40px;
+    box-shadow: 1px 1px 25px 1px black;
+}
+
+aside ul li a:hover {
+    color: rgb(202, 202, 202);
+    background-color: rgb(145, 0, 0);
+    box-shadow: 2px 2px 15px 2px black;
+}
+ 
+main {
+    background: linear-gradient(
+        to bottom,
+        #3E2723,  
+        #4E342E,  
+        #6D4C41,
+        #8D6E63
+    );
+    color: #A1887F;
+    vertical-align: top;
+    display: inline-block;
+    width: 65%;
+    height: 99vh;
+    border-radius: 15px;
+    margin: 0px 0px 30px 40px;
+    box-shadow: 2px 2px 20px 2px;
+}
+
+main p {
+    color: white;
+    margin: 0px 40px 20px 40px;
+    font-size: 1.3rem;
+}
+
+main h1 {
+    text-shadow: 2px 2px 15px black;
+    font-family: "Archivo Black", sans-serif;
+    color: white;
+    margin: 1.3em 1.6em;
+}
+
+iframe {
+    margin-top: 0.5em;
+    width: 75%;
+    height: 59%;
+    border-radius: 25px;
+    box-shadow: 2px 2px 15px 2px black;
+}
+
+footer {
+    background: linear-gradient(
+        to top,
+        #a51b25,  
+        #a01a23,  
+        #8c171f,
+        #5c0f14
+    );
+    display: flex;
+    justify-content: center;
+    padding:1.3em 0em 0.1em 0em;
+    width: 65%;
+    margin: 1em auto;
+    border-radius: 35px;
+    box-shadow: 3px 3px 18px 2px;
+}
+
+footer div.columna {
+    width: 31%;
+}
+
+footer div h2 {
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    margin-bottom: 0.8em;
+}
+
+footer ul {
+    font-family: "Josefin Sans", sans-serif;
+    color: rgb(255, 255, 255);
+    list-style-type: none;
+    font-size: 1.3em;
+}
+footer a {
+    display: inline-block;
+    font-family: "Josefin Sans", sans-serif;
+    color: black;
+    text-decoration: none;
+}
+
+footer ul li {
+    margin: 0.3em 0em 1.3em 0em;
+}
+
+img {
+    display: inline-block;
+    width: 20px;
+    margin-right: 0.3em;
+}
+
+.github {
+    width: 170px;
+}
+
+.github:hover {
+    transform: scale(1.2);
+}
+
+.links {
+    color: white;
+    padding: 0.5em 0.8em 0.5em 0.8em;
+    background-color: rgb(0, 0, 0);
+    border-radius: 18px;
+    box-shadow: 1px 1px 8px 1px black;
+}
+
+.links:hover {
+    background-color: rgb(71, 71, 71);
+    box-shadow: 1px 1px 13px 1px rgb(0, 0, 0);
+    transform: scale(1.2);
+}
+
+.red1 { 
+    color: white;
+    padding: 0.6em;
+    background-color: rgb(228, 37, 37);
+    border-radius: 30px;
+    box-shadow: 1px 1px 7px 1px black;
+}
+
+.red2 {
+    color: white;
+    padding: 0.6em;
+    background-color: rgb(228, 37, 37);
+    border-radius: 30px;
+    box-shadow: 1px 1px 7px 1px black;
+}
+
+.red3 {
+    color: white;
+    padding: 0.6em;
+    background-color: rgb(228, 37, 37);
+    border-radius: 30px;
+    box-shadow: 1px 1px 7px 1px black;
+}
+
+.red1:hover {
+    color: white;
+    background-color: rgb(255, 0, 144);
+    box-shadow: 1px 1px 7px 1px black;
+    transform: scale(1.2);
+}
+
+.red2:hover {
+    color: white;
+    background-color: blue;
+    box-shadow: 1px 1px 7px 1px black;
+    transform: scale(1.2);
+}
+
+.red3:hover {
+    color: white;
+    background-color: rgb(88, 88, 88);
+    box-shadow: 1px 1px 7px 1px black;
+    transform: scale(1.2);
+}

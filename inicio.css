@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a,p, h1 {
+    font-family: "Alan Sans", sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url(img/fondow.png);
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+main {
+    position: relative;
+    align-items: center;
+    background-color: rgba(237, 237, 237, 0.857);
+    padding: 1em 1em;
+    width: 27.5%;
+    min-width: 520px;
+    height: 85vh;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    width: 80%;
+    margin: 1em auto;
+}
+
+#perfil {
+    width: 200px;
+    height: 190px;
+    border-radius: 100px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+header h1 {
+    margin: 0.4em 0em;
+    font-size: 2.4rem;
+}
+
+header p {
+    text-align: center;
+    font-size: 1.18rem;
+}
+
+
+header a {
+    text-decoration: none;
+}
+
+header img {
+    width: 50px;
+}
+
+#redes img {
+    width: 60px;
+    margin: 2em 1em 0em 1em;
+    transition: 0.2s;
+    border-radius: 100px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+#redes img:hover {
+    transform: scale(1.1);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+nav img {
+    width: 45px;
+    position: absolute;
+    left: 4vw;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    width: 100%;
+}
+
+nav ul li {
+    margin: 1em 0em;
+    width: 100%;
+}
+
+nav ul li a {
+    color: black;
+    background-color: rgba(0, 255, 255, 0.533);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.5rem;
+    width: 92%;
+    margin: 0 auto;
+    padding: 0.9em 0.1em 0.9em 0.1em ;
+    border-radius: 35px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+    transition: 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: rgb(27, 200, 200)
+}
+
+@media screen and (max-width: 768px) {
+    nav img {
+    width: 45px;
+    position: absolute;
+    left: 9vw;
+}
+}
+
+
+
+
